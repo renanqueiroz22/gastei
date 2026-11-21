@@ -1,0 +1,6 @@
+{
+  "name": "Gastei",
+  "description": "Aplicativo simples e rápido de controle de despesas empresariais com leitura automática de comprovantes por foto.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
